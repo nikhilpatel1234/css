@@ -1,0 +1,35 @@
+h1{color: rgb(0, 0, 0);}
+h1{background-color: rgb(166, 83, 238);}
+h3{color: aquamarine;}
+button{
+    color: bisque;
+    background: #000000;
+}
+p{
+   color: #000000;
+    background-color: rgb(216, 144, 49);
+}
+h2{ color: orange;
+background-color: rgb(200,250,120);}
+button{ background-color: rgb(255, 255, 255);
+color: white;}
+h2{text-align: justify;
+border: solid;
+width: 100px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+h1{text-align: center;
+
+font-weight: bold;
+
+text-decoration: red underline;
+line-height: 3;
+letter-spacing: 10px;
+font-size: 50px;
+font-family:  Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;}
+h3{text-align: justify};
+h2{font-weight: lighter;
+text-decoration: red line-through;
+line-height: 5;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+a{ text-decoration: none;
+}
